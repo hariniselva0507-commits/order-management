@@ -1,0 +1,1 @@
+package com.robtech.order.domain.event; import java.time.Instant; public final class OrderConfirmed { private final String orderId; private final Instant occurredAt; public OrderConfirmed(String id,Instant at){orderId=id;occurredAt=at;} public String getOrderId(){return orderId;} public Instant getOccurredAt(){return occurredAt;} }

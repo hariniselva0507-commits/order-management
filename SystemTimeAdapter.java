@@ -1,0 +1,1 @@
+package com.robtech.order.adapter.out; import com.robtech.order.port.out.TimeProvider; import java.time.LocalDateTime; public class SystemTimeAdapter implements TimeProvider { public LocalDateTime now(){return LocalDateTime.now();} }

@@ -1,0 +1,1 @@
+package com.robtech.order.domain; public enum OrderStatus { DRAFT, CONFIRMED, PAID, CANCELLED }

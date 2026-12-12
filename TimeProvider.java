@@ -1,0 +1,1 @@
+package com.robtech.order.port.out; import java.time.LocalDateTime; public interface TimeProvider { LocalDateTime now(); }

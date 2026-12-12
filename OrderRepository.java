@@ -1,0 +1,1 @@
+package com.robtech.order.port.out; import com.robtech.order.domain.Order; public interface OrderRepository { void save(Order order); }

@@ -1,0 +1,1 @@
+package com.robtech.order.domain.event; import java.time.Instant; public final class OrderCancelled { private final String orderId; private final Instant occurredAt; public OrderCancelled(String id,Instant at){orderId=id;occurredAt=at;} public String getOrderId(){return orderId;} public Instant getOccurredAt(){return occurredAt;} }

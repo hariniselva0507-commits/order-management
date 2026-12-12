@@ -1,0 +1,1 @@
+package com.robtech.order.adapter.out; import com.robtech.order.port.out.NotificationPort; public class ConsoleNotificationAdapter implements NotificationPort { public void sendOrderCreatedNotification(String id){System.out.println("Notification: Order created - "+id);} }

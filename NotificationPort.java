@@ -1,0 +1,1 @@
+package com.robtech.order.port.out; public interface NotificationPort { void sendOrderCreatedNotification(String orderId); }

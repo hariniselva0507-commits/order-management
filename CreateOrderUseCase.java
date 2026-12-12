@@ -1,0 +1,1 @@
+package com.robtech.order.port.in; public interface CreateOrderUseCase { void createOrder(String orderId); }
